@@ -10,6 +10,6 @@ Global documentation for Keptex, a password and passkey manager that stores no s
 ## Code
 
 - [Keptex/engine](https://github.com/Keptex/engine): the derivation engine (`@keptex/core`, `@keptex/passkey`) and the Stellar layer (`@keptex/stellar-root`, `@keptex/ledger-sync`), with the specifications ([ALGORITHM.md](https://github.com/Keptex/engine/blob/main/ALGORITHM.md), [LEDGER-SYNC.md](https://github.com/Keptex/engine/blob/main/docs/LEDGER-SYNC.md)) and the public test vectors. Source-available, PolyForm Noncommercial 1.0.0.
-- [Keptex/sync-registry](https://github.com/Keptex/sync-registry): KeptexSyncRegistry, the Soroban contract of Ledger Sync. Not deployed yet.
+- [Keptex/sync-registry](https://github.com/Keptex/sync-registry): KeptexSyncRegistry, the Soroban contract of Ledger Sync. Deployed on testnet (2026-11-12), not on Mainnet.
 
 Status on 2026-11-11: nothing is deployed on a Stellar network and Keptex has no users yet.
