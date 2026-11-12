@@ -1,0 +1,15 @@
+# Gitleaks configuration for the Keptex documentation.
+#
+# The default rules stay on. One pattern is allowlisted: the public HMAC and
+# HKDF domain separators of the specification, such as com.keptex.ledger.v1,
+# which the generic rule flags when they follow the word "key". They are
+# published constants, not secrets.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Public domain separators"
+regexes = [
+  '''^com\.keptex\.[A-Za-z0-9.-]+$''',
+]
